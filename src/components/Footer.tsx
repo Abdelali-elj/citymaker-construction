@@ -17,8 +17,7 @@ export function Footer() {
           <div className="space-y-4">
             <CityMakerLogo
               variant="light"
-              showSubtitle
-              subtitle={t.brand.tagline}
+              className="h-20"
             />
             <p className="text-sm text-slate-400 leading-relaxed">
               {t.footer.description}

@@ -92,8 +92,7 @@ export function PrintableQuoteSheet({
         <div className="space-y-2">
           <CityMakerLogo
             variant="dark"
-            showSubtitle
-            subtitle={t.brand.tagline}
+            className="h-20"
           />
           <p className="text-xs text-slate-600 max-w-sm">
             {t.contact.officeAddress}
